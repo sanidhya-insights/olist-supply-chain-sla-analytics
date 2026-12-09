@@ -139,4 +139,4 @@ Revenue at Risk = CALCULATE(SUM('tbl_supply_chain_master'[total_order_value]), '
 
 Data Analyst | SQL • Power BI • Python • Excel
 
-📍 Hyderabad, Telangana | 🔗 [LinkedIn](https://www.linkedin.com/in/sanidhyaswain) | 📧 sanidhyaswain22@gmail.com
+📍 Hyderabad, Telangana | 🔗 [LinkedIn](https://www.linkedin.com/in/sanidhya-swain) | 📧 sanidhyaswain22@gmail.com
